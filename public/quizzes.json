@@ -99,6 +99,21 @@
       "id": "css-maintenance",
       "name": "CSS · Совместимость и поддержка кода",
       "file": "quizzes/css-maintenance.json"
+    },
+    {
+      "id": "a11y-wcag",
+      "name": "A11y · Основы и WCAG",
+      "file": "quizzes/a11y-wcag.json"
+    },
+    {
+      "id": "a11y-semantics",
+      "name": "A11y · Семантика и ARIA",
+      "file": "quizzes/a11y-semantics.json"
+    },
+    {
+      "id": "a11y-practice",
+      "name": "A11y · Проверка и мультимедиа",
+      "file": "quizzes/a11y-practice.json"
     }
   ]
 }
