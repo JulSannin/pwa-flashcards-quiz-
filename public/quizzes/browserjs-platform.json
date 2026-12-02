@@ -1,0 +1,148 @@
+[
+  {
+    "q": "Какие интерфейсы относятся к работе с окружением браузера?",
+    "options": [
+      "window.history",
+      "String.prototype",
+      "window.location",
+      "Array.prototype"
+    ],
+    "correct": [
+      0,
+      2
+    ]
+  },
+  {
+    "q": "Как получить объект для проверки условия ширины, похожего на CSS-медиазапрос?",
+    "options": [
+      "window.matchMedia('(max-width: 700px)')",
+      "window.querySelector('(max-width: 700px)')",
+      "document.createElement('media')",
+      "window.location.matches('(max-width: 700px)')"
+    ],
+    "correct": [
+      0
+    ]
+  },
+  {
+    "q": "Если rect.top равен 120, а window.scrollY — 300, какова координата верхней границы элемента относительно документа?",
+    "options": [
+      "120",
+      "300",
+      "420",
+      "180"
+    ],
+    "correct": [
+      2
+    ]
+  },
+  {
+    "q": "Как прямо проверить наличие IntersectionObserver перед использованием?",
+    "options": [
+      "Сравнить ширину окна с типичным экраном телефона.",
+      "Считать, что API есть у любой версии браузера с похожим именем.",
+      "Проверить, загружены ли стили страницы.",
+      "Проверить typeof window.IntersectionObserver === 'function'."
+    ],
+    "correct": [
+      3
+    ]
+  },
+  {
+    "q": "Какие утверждения описывают JSON и XML?",
+    "options": [
+      "XML поддерживает элементы и атрибуты.",
+      "JSON требует закрывающий тег у каждого значения.",
+      "JSON может представить упорядоченный массив значений.",
+      "В XML запрещены вложенные элементы."
+    ],
+    "correct": [
+      0,
+      2
+    ]
+  },
+  {
+    "q": "Где узнать предпочитаемые браузером языки?",
+    "options": [
+      "window.location.pathname",
+      "navigator.languages",
+      "document.forms",
+      "window.history.length"
+    ],
+    "correct": [
+      1
+    ]
+  },
+  {
+    "q": "Как программно сфокусировать поле без прокрутки?",
+    "options": [
+      "input.scrollIntoView({ block: 'nearest' })",
+      "document.activeElement = input",
+      "input.setAttribute('hidden', '')",
+      "input.focus({ preventScroll: true })"
+    ],
+    "correct": [
+      3
+    ]
+  },
+  {
+    "q": "Что использовать, чтобы прокрутить страницу к подсказке за пределами экрана без перевода фокуса?",
+    "options": [
+      "hint.scrollIntoView({ block: 'nearest' })",
+      "hint.focus()",
+      "hint.getBoundingClientRect()",
+      "document.activeElement = hint"
+    ],
+    "correct": [
+      0
+    ]
+  },
+  {
+    "q": "Как программно отправить форму с той же встроенной проверкой, что при нажатии на её кнопку отправки?",
+    "options": [
+      "form.reset()",
+      "form.submit()",
+      "form.requestSubmit()",
+      "form.checkValidity()"
+    ],
+    "correct": [
+      2
+    ]
+  },
+  {
+    "q": "Какой API уведомит, когда карточка окажется в области просмотра, без ручного опроса её координат?",
+    "options": [
+      "URLSearchParams",
+      "IntersectionObserver",
+      "MutationObserver",
+      "window.history"
+    ],
+    "correct": [
+      1
+    ]
+  },
+  {
+    "q": "Как получить оба значения tag из ?tag=js&tag=dom?",
+    "options": [
+      "params.get('tag')",
+      "params.has('tag')",
+      "params.set('tag', 'dom')",
+      "params.getAll('tag')"
+    ],
+    "correct": [
+      3
+    ]
+  },
+  {
+    "q": "В каком случае скрипт обычно может закрыть окно?",
+    "options": [
+      "У него есть доступная ссылка на окно, открытое через window.open().",
+      "Он знает название любой вкладки пользователя.",
+      "Вкладка открыта другим сайтом и имеет тот же язык.",
+      "Элемент внутри iframe получает событие click."
+    ],
+    "correct": [
+      0
+    ]
+  }
+]

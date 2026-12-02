@@ -144,6 +144,21 @@
       "id": "js-browser",
       "name": "JS · Браузер, события и память",
       "file": "quizzes/js-browser.json"
+    },
+    {
+      "id": "browserjs-dom",
+      "name": "JS в браузере · DOM и коллекции",
+      "file": "quizzes/browserjs-dom.json"
+    },
+    {
+      "id": "browserjs-events",
+      "name": "JS в браузере · События",
+      "file": "quizzes/browserjs-events.json"
+    },
+    {
+      "id": "browserjs-platform",
+      "name": "JS в браузере · API окна и страницы",
+      "file": "quizzes/browserjs-platform.json"
     }
   ]
 }
