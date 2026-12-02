@@ -1,0 +1,210 @@
+[
+  {
+    "q": "Какие значения являются примитивами?",
+    "options": [
+      "[1, 2]",
+      "123n",
+      "Symbol('id')",
+      "new Number(5)"
+    ],
+    "correct": [
+      1,
+      2
+    ]
+  },
+  {
+    "q": "Каковы результаты '0' == 0 и '0' === 0 соответственно?",
+    "options": [
+      "true и false",
+      "false и true",
+      "true и true",
+      "false и false"
+    ],
+    "correct": [
+      0
+    ]
+  },
+  {
+    "q": "Что вернёт чтение свойства missing у объекта {}?",
+    "options": [
+      "null",
+      "false",
+      "ReferenceError",
+      "undefined"
+    ],
+    "correct": [
+      3
+    ]
+  },
+  {
+    "q": "Какие выражения возвращают false?",
+    "options": [
+      "Boolean('0')",
+      "Boolean(0n)",
+      "Boolean([])",
+      "Boolean(NaN)"
+    ],
+    "correct": [
+      1,
+      3
+    ]
+  },
+  {
+    "q": "Какое выражение истинно после const a = {x: 1}, b = a?",
+    "options": [
+      "a === {x: 1}",
+      "[1] === [1]",
+      "a === b",
+      "({}) === ({})"
+    ],
+    "correct": [
+      2
+    ]
+  },
+  {
+    "q": "Какое выражение вернёт true?",
+    "options": [
+      "Number.isNaN('abc')",
+      "NaN === NaN",
+      "Number.isNaN(undefined)",
+      "Number.isNaN(Number('abc'))"
+    ],
+    "correct": [
+      3
+    ]
+  },
+  {
+    "q": "Что вернёт typeof 'cat'.toUpperCase()?",
+    "options": [
+      "'object'",
+      "'string'",
+      "'function'",
+      "'undefined'"
+    ],
+    "correct": [
+      1
+    ]
+  },
+  {
+    "q": "Что вычислит выражение 0 || 'запасной вариант'?",
+    "options": [
+      "0",
+      "true",
+      "'запасной вариант'",
+      "false"
+    ],
+    "correct": [
+      2
+    ]
+  },
+  {
+    "q": "Что вернёт !!'false'?",
+    "options": [
+      "true",
+      "false",
+      "'false'",
+      "undefined"
+    ],
+    "correct": [
+      0
+    ]
+  },
+  {
+    "q": "Что вернёт -7 % 3?",
+    "options": [
+      "2",
+      "1",
+      "-2",
+      "-1"
+    ],
+    "correct": [
+      3
+    ]
+  },
+  {
+    "q": "Какой вызов отличит массив от объекта вида {0: 'a', length: 1}?",
+    "options": [
+      "typeof value === 'object'",
+      "Array.isArray(value)",
+      "Boolean(value.length)",
+      "Object.hasOwn(value, 'length')"
+    ],
+    "correct": [
+      1
+    ]
+  },
+  {
+    "q": "Какие выражения возвращают примитив false?",
+    "options": [
+      "Boolean(new Boolean(false))",
+      "new Boolean(false)",
+      "new Boolean(false).valueOf()",
+      "Boolean(0)"
+    ],
+    "correct": [
+      2,
+      3
+    ]
+  },
+  {
+    "q": "Какие выражения верны для const list = []?",
+    "options": [
+      "typeof list === 'object'",
+      "typeof list === 'array'",
+      "list instanceof Array",
+      "list instanceof String"
+    ],
+    "correct": [
+      0,
+      2
+    ]
+  },
+  {
+    "q": "Что происходит при let value = 5, а затем value = 'пять'?",
+    "options": [
+      "Движок преобразует 'пять' в число.",
+      "То же имя получает значение другого типа.",
+      "Всегда возникает SyntaxError.",
+      "Повторное присваивание разрешено только для объектов."
+    ],
+    "correct": [
+      1
+    ]
+  },
+  {
+    "q": "Какое выражение явно преобразует строку в число?",
+    "options": [
+      "'42' + 0",
+      "'42' == 42",
+      "'42' * 1",
+      "Number('42')"
+    ],
+    "correct": [
+      3
+    ]
+  },
+  {
+    "q": "Какой пример показывает работу с общим объектом?",
+    "options": [
+      "Две переменные указывают на один объект, и изменение его поля видно через обе.",
+      "Два одинаковых строковых литерала объединяют поля в один объект.",
+      "Присваивание числа создаёт общий объект для арифметики.",
+      "Два литерала {} всегда имеют одну идентичность."
+    ],
+    "correct": [
+      0
+    ]
+  },
+  {
+    "q": "Как точно проверить значение null, отличив его от объектов?",
+    "options": [
+      "typeof value === 'object'",
+      "value == undefined",
+      "value === null",
+      "value instanceof Object"
+    ],
+    "correct": [
+      2
+    ]
+  }
+]

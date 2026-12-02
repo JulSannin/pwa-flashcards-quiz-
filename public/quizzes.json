@@ -114,6 +114,36 @@
       "id": "a11y-practice",
       "name": "A11y · Проверка и мультимедиа",
       "file": "quizzes/a11y-practice.json"
+    },
+    {
+      "id": "js-types",
+      "name": "JS · Типы и преобразования",
+      "file": "quizzes/js-types.json"
+    },
+    {
+      "id": "js-scopes",
+      "name": "JS · Области видимости и выполнение",
+      "file": "quizzes/js-scopes.json"
+    },
+    {
+      "id": "js-functions",
+      "name": "JS · Функции и контекст вызова",
+      "file": "quizzes/js-functions.json"
+    },
+    {
+      "id": "js-collections",
+      "name": "JS · Массивы, строки и коллекции",
+      "file": "quizzes/js-collections.json"
+    },
+    {
+      "id": "js-objects",
+      "name": "JS · Объекты и прототипы",
+      "file": "quizzes/js-objects.json"
+    },
+    {
+      "id": "js-browser",
+      "name": "JS · Браузер, события и память",
+      "file": "quizzes/js-browser.json"
     }
   ]
 }
