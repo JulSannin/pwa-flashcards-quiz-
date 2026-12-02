@@ -159,6 +159,21 @@
       "id": "browserjs-platform",
       "name": "JS в браузере · API окна и страницы",
       "file": "quizzes/browserjs-platform.json"
+    },
+    {
+      "id": "asyncjs-loop",
+      "name": "Async JS · Цикл событий",
+      "file": "quizzes/asyncjs-loop.json"
+    },
+    {
+      "id": "asyncjs-promises",
+      "name": "Async JS · Промисы и async/await",
+      "file": "quizzes/asyncjs-promises.json"
+    },
+    {
+      "id": "asyncjs-network",
+      "name": "Async JS · Запросы и порядок операций",
+      "file": "quizzes/asyncjs-network.json"
     }
   ]
 }

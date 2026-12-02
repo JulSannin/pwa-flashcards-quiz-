@@ -1,0 +1,88 @@
+[
+  {
+    "q": "Какие состояния Promise относятся к settled?",
+    "options": [
+      "pending",
+      "fulfilled",
+      "rejected",
+      "scheduled"
+    ],
+    "correct": [
+      1,
+      2
+    ]
+  },
+  {
+    "q": "В каком примере функция передана как синхронный колбэк?",
+    "options": [
+      "setTimeout(() => update(), 0)",
+      "queueMicrotask(() => update())",
+      "Promise.resolve().then(() => update())",
+      "[1, 2].map(value => value * 2)"
+    ],
+    "correct": [
+      3
+    ]
+  },
+  {
+    "q": "API принимает колбэк (error, value). Как вызывающий код узнаёт об ошибке, доставленной этим способом?",
+    "options": [
+      "Проверяет первый аргумент внутри колбэка",
+      "Оборачивает первоначальный вызов API в try/catch и ждёт асинхронного throw",
+      "Считывает автоматически созданное свойство value.error",
+      "Проверяет возвращаемое значение функции сразу после вызова API"
+    ],
+    "correct": [
+      0
+    ]
+  },
+  {
+    "q": "Нужно, чтобы следующий then получил результат save(value). Что следует вернуть из обработчика предыдущего then?",
+    "options": [
+      "Исходное значение value сразу после вызова save(value)",
+      "Результат console.log(save(value))",
+      "Промис, возвращаемый save(value)",
+      "Функцию () => save(value)"
+    ],
+    "correct": [
+      2
+    ]
+  },
+  {
+    "q": "Какие утверждения про async/await верны?",
+    "options": [
+      "async-функция всегда возвращает промис",
+      "await приостанавливает все обработчики событий на странице",
+      "try/catch вокруг await может перехватить отклонение ожидаемого промиса",
+      "await заставляет браузер ждать все запущенные сетевые запросы"
+    ],
+    "correct": [
+      0,
+      2
+    ]
+  },
+  {
+    "q": "Первый сервер быстро отказал, а второй ответил чуть позже. Какой комбинатор вернёт первый успешный ответ?",
+    "options": [
+      "Promise.race",
+      "Promise.all",
+      "Promise.allSettled",
+      "Promise.any"
+    ],
+    "correct": [
+      3
+    ]
+  },
+  {
+    "q": "Что вернёт Promise.allSettled([Promise.reject(\"x\"), Promise.resolve(\"y\")])?",
+    "options": [
+      "Отклонение со значением \"x\"",
+      "[{status: \"rejected\", reason: \"x\"}, {status: \"fulfilled\", value: \"y\"}]",
+      "[{status: \"fulfilled\", value: \"y\"}]",
+      "Отклонение с AggregateError"
+    ],
+    "correct": [
+      1
+    ]
+  }
+]
