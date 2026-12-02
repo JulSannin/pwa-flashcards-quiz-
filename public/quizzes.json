@@ -194,6 +194,36 @@
       "id": "ecma-expressions",
       "name": "ECMAScript · Строки, массивы и значения по умолчанию",
       "file": "quizzes/ecma-expressions.json"
+    },
+    {
+      "id": "react-basics",
+      "name": "React · Компоненты и JSX",
+      "file": "quizzes/react-basics.json"
+    },
+    {
+      "id": "react-rendering",
+      "name": "React · Рендеринг и жизненный цикл",
+      "file": "quizzes/react-rendering.json"
+    },
+    {
+      "id": "react-composition",
+      "name": "React · Композиция и управление состоянием",
+      "file": "quizzes/react-composition.json"
+    },
+    {
+      "id": "react-hooks",
+      "name": "React · Хуки, эффекты и refs",
+      "file": "quizzes/react-hooks.json"
+    },
+    {
+      "id": "react-web",
+      "name": "React · Формы, DOM и обработка ошибок",
+      "file": "quizzes/react-web.json"
+    },
+    {
+      "id": "react-loading",
+      "name": "React · Загрузка, маршрутизация и оптимизация",
+      "file": "quizzes/react-loading.json"
     }
   ]
 }
