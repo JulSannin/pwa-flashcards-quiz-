@@ -1,0 +1,88 @@
+[
+  {
+    "q": "Что получится при обходе for (const item of new Map([[\"x\", 1], [\"y\", 2]]))?",
+    "options": [
+      "Сначала \"x\", затем \"y\"",
+      "Сначала 1, затем 2",
+      "Сначала [\"x\", 1], затем [\"y\", 2]",
+      "Пустая последовательность"
+    ],
+    "correct": [
+      2
+    ]
+  },
+  {
+    "q": "Какие свойства есть у WeakMap?",
+    "options": [
+      "Хранит связанные с ключом данные",
+      "Перебирается через for...of",
+      "Поддерживает числовые ключи",
+      "Не удерживает объект-ключ от сборки мусора сама по себе"
+    ],
+    "correct": [
+      0,
+      3
+    ]
+  },
+  {
+    "q": "Что вернёт первый it.next() после const it = (function* () { yield 1; return 2; })()?",
+    "options": [
+      "{ value: 2, done: true }",
+      "{ value: 1, done: false }",
+      "{ value: 1, done: true }",
+      "1"
+    ],
+    "correct": [
+      1
+    ]
+  },
+  {
+    "q": "Какой метод вызывает for...of, чтобы получить итератор?",
+    "options": [
+      "valueOf()",
+      "next()",
+      "Object.keys()",
+      "[Symbol.iterator]()"
+    ],
+    "correct": [
+      3
+    ]
+  },
+  {
+    "q": "У объекта map вызвали map.set(\"x\", undefined). Как надёжно отличить эту запись от отсутствующей?",
+    "options": [
+      "map.get(\"x\") !== undefined",
+      "Object.hasOwn(map, \"x\")",
+      "map.has(\"x\")",
+      "Boolean(map.get(\"x\"))"
+    ],
+    "correct": [
+      2
+    ]
+  },
+  {
+    "q": "Чему равен new Set([1, 1, NaN, NaN, 2]).size?",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "correct": [
+      1
+    ]
+  },
+  {
+    "q": "Какие варианты дают по одной итерации на каждый элемент Set?",
+    "options": [
+      "for (const value of set) { … }",
+      "for (const key of Object.keys(set)) { … }",
+      "for (const [value, sameValue] of set.entries()) { … }",
+      "for (const value of set.size) { … }"
+    ],
+    "correct": [
+      0,
+      2
+    ]
+  }
+]
