@@ -264,6 +264,21 @@
       "id": "asyncjs-mutations",
       "name": "Async JS · MutationObserver",
       "file": "quizzes/asyncjs-mutations.json"
+    },
+    {
+      "id": "ts-fundamentals",
+      "name": "TypeScript · Типы и проверка кода",
+      "file": "quizzes/ts-fundamentals.json"
+    },
+    {
+      "id": "ts-functions-classes",
+      "name": "TypeScript · Функции, классы и декораторы",
+      "file": "quizzes/ts-functions-classes.json"
+    },
+    {
+      "id": "ts-projects",
+      "name": "TypeScript · JSX, модули и декларации",
+      "file": "quizzes/ts-projects.json"
     }
   ]
 }
