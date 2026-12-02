@@ -1,0 +1,75 @@
+[
+  {
+    "q": "Функция запроса возвращает задачи проекта projectId с фильтром filter. Какой ключ разделяет результаты по обоим параметрам?",
+    "options": [
+      "[\"tasks\", projectId, filter]",
+      "[\"tasks\", projectId]",
+      "[\"tasks\", filter]",
+      "[\"tasks\"]"
+    ],
+    "correct": [
+      0
+    ]
+  },
+  {
+    "q": "Данные должны считаться свежими 60 секунд, а неактивная запись должна храниться 10 минут. Какие настройки нужны?",
+    "options": [
+      "staleTime: 600_000, gcTime: 60_000",
+      "staleTime: 60_000, gcTime: 600_000",
+      "staleTime: 60, gcTime: 10",
+      "staleTime: 600_000, gcTime: 600_000"
+    ],
+    "correct": [
+      1
+    ]
+  },
+  {
+    "q": "После успешного добавления задачи нужно пометить списки с ключами [\"tasks\", projectId] как устаревшие. Какой вызов подходит?",
+    "options": [
+      "queryClient.getQueryData({ queryKey: [\"tasks\"] })",
+      "queryClient.clear()",
+      "queryClient.invalidateQueries({ queryKey: [\"tasks\"], exact: true })",
+      "queryClient.invalidateQueries({ queryKey: [\"tasks\"] })"
+    ],
+    "correct": [
+      3
+    ]
+  },
+  {
+    "q": "Какие части API нужно добавить в стандартную конфигурацию Redux store для RTK Query?",
+    "options": [
+      "api.middleware в список middleware",
+      "Вызов React-хука useQuery внутри редьюсера",
+      "api.reducer под ключом api.reducerPath",
+      "Сопоставление staleTime с каждым полем ответа"
+    ],
+    "correct": [
+      0,
+      2
+    ]
+  },
+  {
+    "q": "Когда useGetTaskQuery(5) в двух компонентах будет использовать одну запись RTK Query?",
+    "options": [
+      "Когда оба вызова относятся к одному store, API и endpoint с одинаковыми сериализованными аргументами",
+      "Только когда компоненты имеют одинаковый React key",
+      "Когда параметры различаются, но оба ответа содержат одинаковое поле id",
+      "Только когда каждый компонент сначала создаёт отдельный Redux store"
+    ],
+    "correct": [
+      0
+    ]
+  },
+  {
+    "q": "Какое утверждение правильно сопоставляет библиотеки и их хранилища?",
+    "options": [
+      "TanStack Query требует Redux store, а RTK Query требует QueryClient",
+      "Обе библиотеки хранят кэш в localStorage по умолчанию",
+      "TanStack Query использует QueryClient, а RTK Query интегрируется с Redux store",
+      "Обе библиотеки определяют записи по ключу React-компонента"
+    ],
+    "correct": [
+      2
+    ]
+  }
+]

@@ -279,6 +279,16 @@
       "id": "ts-projects",
       "name": "TypeScript · JSX, модули и декларации",
       "file": "quizzes/ts-projects.json"
+    },
+    {
+      "id": "state-redux",
+      "name": "Управление состоянием · Redux и Redux Toolkit",
+      "file": "quizzes/state-redux.json"
+    },
+    {
+      "id": "state-server-cache",
+      "name": "Управление состоянием · TanStack Query и RTK Query",
+      "file": "quizzes/state-server-cache.json"
     }
   ]
 }
