@@ -224,6 +224,26 @@
       "id": "react-loading",
       "name": "React · Загрузка, маршрутизация и оптимизация",
       "file": "decks/react-loading.json"
+    },
+    {
+      "id": "oopfp-objects",
+      "name": "ООП и ФП · Объекты JavaScript",
+      "file": "decks/oopfp-objects.json"
+    },
+    {
+      "id": "oopfp-design",
+      "name": "ООП и ФП · Принципы и шаблоны проектирования",
+      "file": "decks/oopfp-design.json"
+    },
+    {
+      "id": "oopfp-functional",
+      "name": "ООП и ФП · Функциональный и реактивный подходы",
+      "file": "decks/oopfp-functional.json"
+    },
+    {
+      "id": "oopfp-architecture",
+      "name": "ООП и ФП · Поток данных и архитектура",
+      "file": "decks/oopfp-architecture.json"
     }
   ]
 }
