@@ -1,5 +1,34 @@
 {
-    "quizzes":  [
-
-                ]
+  "quizzes": [
+    {
+      "id": "web-dns",
+      "name": "Загрузка страницы и DNS",
+      "file": "quizzes/web-dns.json"
+    },
+    {
+      "id": "web-http",
+      "name": "HTTP и сетевые соединения",
+      "file": "quizzes/web-http.json"
+    },
+    {
+      "id": "web-api",
+      "name": "API и передача событий",
+      "file": "quizzes/web-api.json"
+    },
+    {
+      "id": "web-browser",
+      "name": "Хранилище и фоновые задачи браузера",
+      "file": "quizzes/web-browser.json"
+    },
+    {
+      "id": "web-identity",
+      "name": "TLS, сессии и идентификаторы",
+      "file": "quizzes/web-identity.json"
+    },
+    {
+      "id": "web-security",
+      "name": "Безопасность и свойства HTTP",
+      "file": "quizzes/web-security.json"
+    }
+  ]
 }

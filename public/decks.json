@@ -1,5 +1,34 @@
 {
-    "decks":  [
-
-              ]
+  "decks": [
+    {
+      "id": "web-dns",
+      "name": "Загрузка страницы и DNS",
+      "file": "decks/web-dns.json"
+    },
+    {
+      "id": "web-http",
+      "name": "HTTP и сетевые соединения",
+      "file": "decks/web-http.json"
+    },
+    {
+      "id": "web-api",
+      "name": "API и передача событий",
+      "file": "decks/web-api.json"
+    },
+    {
+      "id": "web-browser",
+      "name": "Хранилище и фоновые задачи браузера",
+      "file": "decks/web-browser.json"
+    },
+    {
+      "id": "web-identity",
+      "name": "TLS, сессии и идентификаторы",
+      "file": "decks/web-identity.json"
+    },
+    {
+      "id": "web-security",
+      "name": "Безопасность и свойства HTTP",
+      "file": "decks/web-security.json"
+    }
+  ]
 }
