@@ -54,6 +54,31 @@
       "id": "webapi-performance",
       "name": "Производительность загрузки",
       "file": "decks/webapi-performance.json"
+    },
+    {
+      "id": "html-foundations",
+      "name": "HTML · Структура и стандарты",
+      "file": "decks/html-foundations.json"
+    },
+    {
+      "id": "html-semantics",
+      "name": "HTML · Семантика и доступность",
+      "file": "decks/html-semantics.json"
+    },
+    {
+      "id": "html-forms",
+      "name": "HTML · Формы и управление",
+      "file": "decks/html-forms.json"
+    },
+    {
+      "id": "html-resources",
+      "name": "HTML · Страница и ресурсы",
+      "file": "decks/html-resources.json"
+    },
+    {
+      "id": "html-media",
+      "name": "HTML · Медиа и графика",
+      "file": "decks/html-media.json"
     }
   ]
 }

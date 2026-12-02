@@ -1,0 +1,199 @@
+[
+  {
+    "q": "Какие элементы могут служить кнопкой отправки формы?",
+    "options": [
+      "<button type='button'>",
+      "<button type='submit'>",
+      "<input type='reset'>",
+      "<input type='submit'>"
+    ],
+    "correct": [
+      1,
+      3
+    ]
+  },
+  {
+    "q": "Какой тип поля подходит для выбора единственного пункта в группе с одинаковым name?",
+    "options": [
+      "checkbox",
+      "radio",
+      "range",
+      "hidden"
+    ],
+    "correct": [
+      1
+    ]
+  },
+  {
+    "q": "Что связывает поле с элементом <datalist id='cities'>?",
+    "options": [
+      "name='cities'",
+      "for='cities'",
+      "list='cities'",
+      "value='cities'"
+    ],
+    "correct": [
+      2
+    ]
+  },
+  {
+    "q": "Как обозначить поле, в котором пользователь создаёт новый пароль?",
+    "options": [
+      "autocomplete='current-password'",
+      "autocomplete='username'",
+      "autocomplete='new-password'",
+      "autocomplete='one-time-code'"
+    ],
+    "correct": [
+      2
+    ]
+  },
+  {
+    "q": "Какой элемент подходит для результата калькулятора, вычисленного из двух полей?",
+    "options": [
+      "<datalist>",
+      "<output>",
+      "<input type='hidden'>",
+      "<legend>"
+    ],
+    "correct": [
+      1
+    ]
+  },
+  {
+    "q": "Что вернёт valueAsNumber у пустого поля <input type='number'>?",
+    "options": [
+      "0",
+      "Пустую строку",
+      "null",
+      "NaN"
+    ],
+    "correct": [
+      3
+    ]
+  },
+  {
+    "q": "Какие пары «сценарий — элемент» верны?",
+    "options": [
+      "Занято 60 ГБ из 100 ГБ — <meter>",
+      "Загрузка файла завершена на 60 процентов — <progress>",
+      "Неизвестный прогресс задачи — <meter>",
+      "Оценка 8 из 10 — <progress>"
+    ],
+    "correct": [
+      0,
+      1
+    ]
+  },
+  {
+    "q": "Что создать внутри <select>, чтобы подписать группу вариантов?",
+    "options": [
+      "<fieldset> с <legend>",
+      "<option> с вложенными <option>",
+      "<label> вокруг нескольких вариантов",
+      "<optgroup label='Название'>"
+    ],
+    "correct": [
+      3
+    ]
+  },
+  {
+    "q": "Что выбрать для перехода к отдельной странице профиля?",
+    "options": [
+      "<a href='/profile'>",
+      "<button type='button'>",
+      "<div role='button'>",
+      "<input type='submit'>"
+    ],
+    "correct": [
+      0
+    ]
+  },
+  {
+    "q": "Как подсказать экранной клавиатуре показать на клавише Enter действие поиска?",
+    "options": [
+      "inputmode='search'",
+      "enterkeyhint='search'",
+      "autocomplete='search'",
+      "pattern='search'"
+    ],
+    "correct": [
+      1
+    ]
+  },
+  {
+    "q": "Какие утверждения верны для <form novalidate>?",
+    "options": [
+      "Сервер автоматически перестаёт проверять данные.",
+      "При отправке формы пропускается встроенная проверка браузера.",
+      "Поля перестают иметь значения.",
+      "Сервер всё ещё может отклонить неверные данные."
+    ],
+    "correct": [
+      1,
+      3
+    ]
+  },
+  {
+    "q": "Как показать цифровую клавиатуру для текстового поля PIN, не меняя тип поля?",
+    "options": [
+      "inputmode='numeric'",
+      "type='hidden'",
+      "enterkeyhint='done'",
+      "autocomplete='off'"
+    ],
+    "correct": [
+      0
+    ]
+  },
+  {
+    "q": "Какие утверждения верны для <input pattern='[0-9]{4}'> без required?",
+    "options": [
+      "Значение 1234 удовлетворяет шаблону.",
+      "Наличие pattern само по себе делает поле обязательным.",
+      "Значение PIN-1234 не соответствует шаблону целиком.",
+      "Браузер заменит любое неверное значение пустой строкой."
+    ],
+    "correct": [
+      0,
+      2
+    ]
+  },
+  {
+    "q": "Что потребуется для <label for='email'>, чтобы подпись относилась к нужному полю?",
+    "options": [
+      "name='email' без id",
+      "id='email'",
+      "placeholder='email'",
+      "value='email'"
+    ],
+    "correct": [
+      1
+    ]
+  },
+  {
+    "q": "Какая пара подходит для отправки файла обычной HTML-формой?",
+    "options": [
+      "method='get' и enctype='text/plain'",
+      "method='post' и enctype='application/json'",
+      "method='post' и enctype='multipart/form-data'",
+      "method='get' и enctype='multipart/form-data'"
+    ],
+    "correct": [
+      2
+    ]
+  },
+  {
+    "q": "Какие пары «значение capture — предпочтительная камера» верны?",
+    "options": [
+      "user — со стороны пользователя",
+      "environment — со стороны окружения",
+      "user — камера, направленная от пользователя",
+      "background — фоновая запись"
+    ],
+    "correct": [
+      0,
+      1
+    ]
+  }
+]
