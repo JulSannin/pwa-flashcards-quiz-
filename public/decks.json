@@ -259,6 +259,11 @@
       "id": "frontend-bundling",
       "name": "Tree shaking и разбиение сборки",
       "file": "decks/frontend-bundling.json"
+    },
+    {
+      "id": "asyncjs-mutations",
+      "name": "Async JS · MutationObserver",
+      "file": "decks/asyncjs-mutations.json"
     }
   ]
 }

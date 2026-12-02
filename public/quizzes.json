@@ -259,6 +259,11 @@
       "id": "frontend-bundling",
       "name": "Tree shaking и разбиение сборки",
       "file": "quizzes/frontend-bundling.json"
+    },
+    {
+      "id": "asyncjs-mutations",
+      "name": "Async JS · MutationObserver",
+      "file": "quizzes/asyncjs-mutations.json"
     }
   ]
 }
