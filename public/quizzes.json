@@ -249,6 +249,16 @@
       "id": "webapi-localization",
       "name": "Мультиязычные сайты",
       "file": "quizzes/webapi-localization.json"
+    },
+    {
+      "id": "frontend-structure",
+      "name": "Модули, Atomic Design и FSD",
+      "file": "quizzes/frontend-structure.json"
+    },
+    {
+      "id": "frontend-bundling",
+      "name": "Tree shaking и разбиение сборки",
+      "file": "quizzes/frontend-bundling.json"
     }
   ]
 }
