@@ -79,6 +79,26 @@
       "id": "html-media",
       "name": "HTML · Медиа и графика",
       "file": "quizzes/html-media.json"
+    },
+    {
+      "id": "css-selectors",
+      "name": "CSS · Селекторы и каскад",
+      "file": "quizzes/css-selectors.json"
+    },
+    {
+      "id": "css-layout",
+      "name": "CSS · Раскладка и позиционирование",
+      "file": "quizzes/css-layout.json"
+    },
+    {
+      "id": "css-visual",
+      "name": "CSS · Оформление и анимации",
+      "file": "quizzes/css-visual.json"
+    },
+    {
+      "id": "css-maintenance",
+      "name": "CSS · Совместимость и поддержка кода",
+      "file": "quizzes/css-maintenance.json"
     }
   ]
 }

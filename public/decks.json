@@ -79,6 +79,26 @@
       "id": "html-media",
       "name": "HTML · Медиа и графика",
       "file": "decks/html-media.json"
+    },
+    {
+      "id": "css-selectors",
+      "name": "CSS · Селекторы и каскад",
+      "file": "decks/css-selectors.json"
+    },
+    {
+      "id": "css-layout",
+      "name": "CSS · Раскладка и позиционирование",
+      "file": "decks/css-layout.json"
+    },
+    {
+      "id": "css-visual",
+      "name": "CSS · Оформление и анимации",
+      "file": "decks/css-visual.json"
+    },
+    {
+      "id": "css-maintenance",
+      "name": "CSS · Совместимость и поддержка кода",
+      "file": "decks/css-maintenance.json"
     }
   ]
 }
