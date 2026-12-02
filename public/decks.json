@@ -29,6 +29,31 @@
       "id": "web-security",
       "name": "Безопасность и свойства HTTP",
       "file": "decks/web-security.json"
+    },
+    {
+      "id": "webapi-rendering",
+      "name": "Рендеринг, PWA и совместимость",
+      "file": "decks/webapi-rendering.json"
+    },
+    {
+      "id": "webapi-interface",
+      "name": "OSI, вёрстка и компоненты",
+      "file": "decks/webapi-interface.json"
+    },
+    {
+      "id": "webapi-rest",
+      "name": "REST и зрелость API",
+      "file": "decks/webapi-rest.json"
+    },
+    {
+      "id": "webapi-browser",
+      "name": "Отрисовка и браузерные API",
+      "file": "decks/webapi-browser.json"
+    },
+    {
+      "id": "webapi-performance",
+      "name": "Производительность загрузки",
+      "file": "decks/webapi-performance.json"
     }
   ]
 }

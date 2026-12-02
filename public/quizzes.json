@@ -29,6 +29,31 @@
       "id": "web-security",
       "name": "Безопасность и свойства HTTP",
       "file": "quizzes/web-security.json"
+    },
+    {
+      "id": "webapi-rendering",
+      "name": "Рендеринг, PWA и совместимость",
+      "file": "quizzes/webapi-rendering.json"
+    },
+    {
+      "id": "webapi-interface",
+      "name": "OSI, вёрстка и компоненты",
+      "file": "quizzes/webapi-interface.json"
+    },
+    {
+      "id": "webapi-rest",
+      "name": "REST и зрелость API",
+      "file": "quizzes/webapi-rest.json"
+    },
+    {
+      "id": "webapi-browser",
+      "name": "Отрисовка и браузерные API",
+      "file": "quizzes/webapi-browser.json"
+    },
+    {
+      "id": "webapi-performance",
+      "name": "Производительность загрузки",
+      "file": "quizzes/webapi-performance.json"
     }
   ]
 }
