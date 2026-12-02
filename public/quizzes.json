@@ -244,6 +244,11 @@
       "id": "oopfp-architecture",
       "name": "ООП и ФП · Поток данных и архитектура",
       "file": "quizzes/oopfp-architecture.json"
+    },
+    {
+      "id": "webapi-localization",
+      "name": "Мультиязычные сайты",
+      "file": "quizzes/webapi-localization.json"
     }
   ]
 }
